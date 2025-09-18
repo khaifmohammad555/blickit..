@@ -10,8 +10,8 @@ Average Rating → 3.92 (customer satisfaction level).
 
 Number of Items → 9K (unique products/items sold).
 
-## Dataset used
--<a href= "https://github.com/khaifmohammad555/blickit../blob/main/blinkiT%20project1.pbix#">Dataset</a>
+## project used
+-<a href= "https://github.com/khaifmohammad555/blickit../blob/main/blinkiT%20project1.pbix#">project</a>
 #📈 Graphs & Charts
 Outlet Establishment Year (Line Chart)
 
@@ -78,11 +78,3 @@ Sales peaked in 2018 but slightly dropped afterward.
 
 Customer ratings are average (3.92/5) → scope for improvement.
 
-🔗 Useful Links
-To learn more or create a similar dashboard, you can explore:
-
-Power BI Official Documentation
-
-Blinkit Official Website
-
-Power BI Visualization Guide
